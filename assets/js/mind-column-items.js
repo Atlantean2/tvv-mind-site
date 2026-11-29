@@ -4,9 +4,9 @@ window.MIND_COLUMN = [
  {
   "slug": "00-home",
   "link": "index.html",
-  "caption": "The Spark Between",
+  "caption": "The Spark From Above",
   "label": "Summary",
-  "alt": "Two golden hands, one human and one of crystalline lattice, almost touching across a single crimson spark"
+  "alt": "A human hand of golden neurons and a brass robotic hand reaching up to receive a spark of light falling from a nebula"
  },
  {
   "slug": "01-hard-problem",
