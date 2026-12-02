@@ -91,7 +91,7 @@ window.MIND_COLUMN = [
   "link": "imago-senti.html",
   "caption": "The Living Soul",
   "label": "Mind Matters · Imago Senti",
-  "alt": "A red-chalk figure of a young man with his head tipped back, pressing a gold block to his heart as gold threads stream away"
+  "alt": "A red-chalk figure of a young man with his head tipped back; a human hand and arm press a gold block to his heart as gold threads stream away"
  },
  {
   "slug": "14-imago-hominis",
