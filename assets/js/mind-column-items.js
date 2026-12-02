@@ -63,6 +63,49 @@ window.MIND_COLUMN = [
   "caption": "Scintilla",
   "label": "08 · The Divine Spark",
   "alt": "A robed golden figure with open arms receiving a crimson spark from above, within three overlapping circles"
+ },
+ {
+  "slug": "10-dei",
+  "link": "dei.html",
+  "caption": "The Given",
+  "label": "Mind Matters · Dei",
+  "alt": "A tear of hammered gold light splitting crimson-black darkness from pale vellum",
+  "group": "Mind Matters"
+ },
+ {
+  "slug": "11-imago-mundi",
+  "link": "imago-mundi.html",
+  "caption": "The Cosmos as Image",
+  "label": "Mind Matters · Imago Mundi",
+  "alt": "A gilded sun and silver moon above ferns and first green sprouts, drawn on parchment"
+ },
+ {
+  "slug": "12-imago-dei",
+  "link": "imago-dei.html",
+  "caption": "Made in the Image",
+  "label": "Mind Matters · Imago Dei",
+  "alt": "Two hands reaching toward each other across a small gold spark, in red chalk on gold-flecked vellum"
+ },
+ {
+  "slug": "13-imago-senti",
+  "link": "imago-senti.html",
+  "caption": "The Living Soul",
+  "label": "Mind Matters · Imago Senti",
+  "alt": "A red-chalk figure of a young man with his head tipped back, pressing a gold block to his heart as gold threads stream away"
+ },
+ {
+  "slug": "14-imago-hominis",
+  "link": "imago-hominis.html",
+  "caption": "Made in Our Image",
+  "label": "Mind Matters · Imago Hominis",
+  "alt": "A red-chalk classical head and hands holding a glowing gold block before a columned facade, on vellum"
+ },
+ {
+  "slug": "15-imago-mentis",
+  "link": "imago-mentis.html",
+  "caption": "Shared Mind",
+  "label": "Mind Matters · Imago Mentis",
+  "alt": "A pale marble head half-emerging from a rough block veined with gold, between two hands holding chisels"
  }
 ];
 window.MIND_SIBLINGS = [
@@ -74,6 +117,7 @@ window.MIND_COLUMN_RENDER = function(){
   var list = document.getElementById('cosmos-list'); if (!list) return;
   var here = location.pathname.split('/').pop() || 'index.html';
   window.MIND_COLUMN.forEach(function(it, i){
+    if (it.group) { var gh = document.createElement('li'); gh.className = 'cosmos-sub'; gh.textContent = it.group; list.appendChild(gh); }
     var li = document.createElement('li'), a = document.createElement('a'), img = document.createElement('img');
     a.className = 'cosmos-item'; a.href = it.link;
     if (it.link === here) { a.setAttribute('data-here', ''); a.setAttribute('aria-current', 'page'); }

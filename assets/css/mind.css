@@ -358,3 +358,48 @@ a.pyr-block:hover{border-color:var(--gold-hi); color:var(--text); box-shadow:0 0
 .pyr-d{font-size:.92rem; line-height:1.5; color:var(--muted)}
 .pyr-u{margin-top:auto; font-family:var(--verdana); font-size:.72rem; color:var(--link)}
 @media (max-width:820px){ .pyr-base{grid-template-columns:1fr} .pyr-top{width:100%} }
+
+/* ===== Mind Matters (six Imago pages) ===== */
+.chapters:has(+ .chapters-imago){border-bottom:1px solid #1c1e26}
+.chapters-imago{border-top:0; display:flex; align-items:center; justify-content:center; gap:.7rem; padding-top:.1rem}
+.chapters-imago .cl{flex:0 0 auto; font-family:var(--verdana); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#E6C667}
+.chapters-imago ul{margin:0; flex:0 1 auto}
+.chain{display:flex; flex-wrap:wrap; align-items:center; gap:.6rem 1rem; margin:0 0 1.2rem; font-family:var(--verdana); font-size:.74rem}
+.chain-up{color:var(--link); text-decoration:none; border:1px solid var(--gold); border-radius:999px; padding:.3rem .8rem}
+.chain-up:hover{background:var(--panel-2)}
+.chain ol{list-style:none; counter-reset:rung; display:flex; flex-wrap:wrap; gap:.3rem .5rem; margin:0; padding:0}
+.chain li{counter-increment:rung}
+.chain li + li::before{content:"\2192"; color:var(--gold); margin-right:.5rem}
+.chain li{display:inline-flex; align-items:center}
+.chain li a{color:var(--text); text-decoration:none; border-bottom:1px dotted var(--gold)}
+.chain li a:hover{color:var(--link)}
+.chain li a[aria-current="page"]{color:var(--crimson-hi); font-weight:bold; border-bottom:2px solid var(--crimson-hi)}
+.gateway-six{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:1100px){ .gateway-six{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:560px){ .gateway-six{grid-template-columns:1fr} }
+.cosmos-sub{list-style:none; font-family:var(--verdana); font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:#E6C667; padding:.9rem 0 0; margin-top:.2rem; border-top:1px solid #1c1c1c}
+.foot-tri{display:inline-block; vertical-align:-.3em; margin-right:.7rem}
+.note-box{background:var(--panel-2); border:1px solid var(--gold); border-radius:10px; padding:.8rem 1.2rem; margin:0 0 2rem}
+.note-box p{margin:0}
+.sonnet blockquote{margin:.4rem 0 0}
+.art-sec .works{padding-left:1.1rem}
+.art-sec .works li{margin:0 0 .8rem}
+.art-sec .rd{display:block; margin-top:.2rem; font-size:.92rem; color:var(--muted)}
+.read h3{font-family:var(--serif); font-weight:normal; color:var(--head); font-size:1.15rem; margin:1.4rem 0 .3rem}
+.expand{background:var(--panel); border:2px solid var(--gold); border-radius:12px; padding:1.3rem 1.5rem; margin:0 0 2.4rem; box-shadow:var(--shadow)}
+.expand h2{border:0; padding:0; margin:0 0 .5rem} .expand h2::after{display:none}
+.expand p{margin:.3rem 0}
+.expand-cta{margin-top:.8rem !important}
+.expand-cta a{display:inline-block; background:var(--crimson); color:#fff; text-decoration:none; font-family:var(--verdana); font-size:.86rem; font-weight:bold; border:1px solid var(--gold-hi); border-radius:999px; padding:.55rem 1.2rem}
+.expand-cta a:hover{background:var(--crimson-hi); color:#fff}
+.expand-cta .dom{margin-left:.6rem; font-family:var(--verdana); font-size:.72rem; color:var(--muted)}
+.soul-cards{list-style:none; margin:1rem 0 0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.9rem}
+.soul-cards a{display:flex; flex-direction:column; gap:.3rem; height:100%; text-decoration:none; color:var(--text); background:var(--panel); border:1px solid var(--gold); border-radius:10px; padding:.9rem 1.1rem}
+.soul-cards a:hover{box-shadow:0 0 0 1px var(--gold-hi), 0 0 18px rgba(230,198,103,.25)}
+.soul-cards strong{font-family:var(--serif); font-weight:normal; color:var(--head); font-size:1.02rem; line-height:1.3}
+.soul-cards span{font-size:.88rem; line-height:1.45; color:var(--muted)}
+@media (max-width:700px){ .soul-cards{grid-template-columns:1fr} }
+@media (max-width:820px){
+  .cosmos-sub{display:none}
+  .chapters-imago{flex-wrap:wrap; justify-content:flex-start}
+}
