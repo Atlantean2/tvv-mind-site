@@ -75,9 +75,9 @@ window.MIND_COLUMN = [
  {
   "slug": "11-imago-mundi",
   "link": "imago-mundi.html",
-  "caption": "The Cosmos as Image",
+  "caption": "The World a Mind Grasps",
   "label": "Mind Matters · Imago Mundi",
-  "alt": "A gilded sun and silver moon above ferns and first green sprouts, drawn on parchment"
+  "alt": "A red-chalk figure looking upward, arms open, with a gilded armillary sphere around the head, drawn on parchment"
  },
  {
   "slug": "12-imago-dei",
@@ -91,7 +91,7 @@ window.MIND_COLUMN = [
   "link": "imago-senti.html",
   "caption": "The Living Soul",
   "label": "Mind Matters · Imago Senti",
-  "alt": "A red-chalk figure of a young man with his head tipped back, pressing a gold block to his heart as gold threads stream away"
+  "alt": "A red-chalk figure of a young man with his head tipped back and his hands behind his head; a gold hand from outside the frame presses a gold block to his heart, with gold threads streaming away"
  },
  {
   "slug": "14-imago-hominis",
@@ -103,9 +103,9 @@ window.MIND_COLUMN = [
  {
   "slug": "15-imago-mentis",
   "link": "imago-mentis.html",
-  "caption": "Shared Mind",
+  "caption": "The Mind's Own Likeness",
   "label": "Mind Matters · Imago Mentis",
-  "alt": "A pale marble head half-emerging from a rough block veined with gold, between two hands holding chisels"
+  "alt": "A calm red-chalk profile; one hand holds a stylus, the other points to gold diagrams of a dome, a gear and a compass, on vellum"
  }
 ];
 window.MIND_SIBLINGS = [
