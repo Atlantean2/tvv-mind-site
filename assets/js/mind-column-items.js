@@ -103,9 +103,9 @@ window.MIND_COLUMN = [
  {
   "slug": "15-imago-mentis",
   "link": "imago-mentis.html",
-  "caption": "The Mind's Own Likeness",
+  "caption": "Shared Mind",
   "label": "Mind Matters · Imago Mentis",
-  "alt": "A calm red-chalk profile; one hand holds a stylus, the other points to gold diagrams of a dome, a gear and a compass, on vellum"
+  "alt": "A pale marble head half-emerging from a rough block veined with gold, between two hands holding chisels"
  }
 ];
 window.MIND_SIBLINGS = [
