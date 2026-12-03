@@ -348,6 +348,8 @@ a.tri:hover{border-color:var(--gold-hi); color:var(--text); box-shadow:0 0 0 1px
 .pyr-art img{display:block; width:100%; height:auto}
 .pyr-motto{margin:1.15rem 0 .15rem; text-align:center}
 .pyr-motto-line{font-family:var(--serif); font-size:1.55rem; line-height:1.25; color:var(--gold-hi); margin:0 0 .55rem}
+.pyr-motto-line sup.fn{font-size:.55em; line-height:0; vertical-align:super; margin-left:.12em}
+.pyr-motto-line sup.fn a{color:var(--gold-hi); text-decoration:none}
 .pyr-motto p{margin:0 auto; max-width:42rem}
 .pyr{display:flex; flex-direction:column; align-items:center; gap:.9rem; margin:1.05rem 0 1rem}
 .pyr-top{width:min(34%,26rem); min-width:15rem}
