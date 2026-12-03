@@ -346,7 +346,10 @@ a.tri:hover{border-color:var(--gold-hi); color:var(--text); box-shadow:0 0 0 1px
 /* ---------- Consciousness Pyramids (home) ---------- */
 .pyr-art{margin:1.2rem 0 0; background:#000; border:1px solid var(--line); border-radius:10px; overflow:hidden; box-shadow:var(--shadow)}
 .pyr-art img{display:block; width:100%; height:auto}
-.pyr{display:flex; flex-direction:column; align-items:center; gap:.9rem; margin:1.2rem 0 1rem}
+.pyr-motto{margin:1.15rem 0 .15rem; text-align:center}
+.pyr-motto-line{font-family:var(--serif); font-size:1.55rem; line-height:1.25; color:var(--gold-hi); margin:0 0 .55rem}
+.pyr-motto p{margin:0 auto; max-width:42rem}
+.pyr{display:flex; flex-direction:column; align-items:center; gap:.9rem; margin:1.05rem 0 1rem}
 .pyr-top{width:min(34%,26rem); min-width:15rem}
 .pyr-base{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; width:100%}
 .pyr-block{display:flex; flex-direction:column; gap:.4rem; height:100%; background:var(--panel); border:1px solid var(--line); border-top:3px solid var(--gold); border-radius:10px; padding:1.1rem 1.25rem 1.2rem; box-shadow:var(--shadow); text-decoration:none; color:var(--text)}
